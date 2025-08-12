@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Certificate Verifier</title>
+  <link rel="stylesheet" href="styel.css"/>
+  <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+  <style>
+    
+    body{
+      background-image:url('image.jpeg') ;
+    }
+    @media (max-width: 800px)
+{
+body{
+  background-image: url("2.jpeg") !important;
+  background-size: cover;
+  background-repeat: no-repeat;
+}
+}
+  </style>
+</head>
+<body>
+  <!-- Branding -->
+  <header class="brand-header">
+    <!-- Replace with your logo if needed -->
+    <img src="logo.png" alt="VaultofCodes Logo" class="brand-logo" />
+    <h1 class="brand-title">VaultofCodes</h1>
+  </header>
+
+  <main>
+    <div class="container">
+      <input id="identifier" type="text" placeholder="Enter Email or ID"/>
+      <button onclick="verifyStudent()">Verify</button>
+    </div>
+
+    <div id="result"></div>
+    <div class="spinner hidden"></div>
+
+    <div class="container-1"></div>
+    <button onclick="viewcertificate()">View  Sample  Certificate</button>
+    <img src="certificate.jpeg" alt="Right aligned" align="center"/>
+<h3>ourcourses</h3>
+    <div class="grid">
+    <div class="grid_item">python</div>
+    <div class="grid_item">web development</div>
+    <div class="grid_item">ai</div>
+    <div class="grid_item">java</div>
+</div>
+
+    </div>
+  </main>
+<table border="1">
+  <tr>
+    <th>Name</th>
+    <th>Course</th>
+    <th>Duration</th>
+  </tr>
+  <tr>
+    <td>Pallapothu Tejaswini</td>
+    <td> Web development</td>
+    <td> 1 Month</td>
+    </td>
+  </tr>
+</table>
+  <div id="toast"></div>
+  <script src="script.js"></script>
+</body>
+</html>
